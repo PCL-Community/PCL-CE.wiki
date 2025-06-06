@@ -50,4 +50,4 @@ Pipe RPC 服务本身作为命名管道通信的服务端，接收客户端的�
 
 RPC 函数。名称后面的三节分别表示接收的参数、内容 (content) 和返回值类型，没有参数则为 `void`，不需要内容则为 `empty`。
 
-**ping** `void` `empty` `empty` - 测试连通性
+**ping** `void` `empty` `empty` - 测试连通性，返回状态为 SUCCESS 的空请求
