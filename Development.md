@@ -93,7 +93,7 @@ git config --global commit.gpgsign true
 
 ## 准备本地仓库
 
-> [!INFORMATION]
+> [!IMPORTANT]
 > 如果你是社区成员，直接 clone 本仓库即可；如果你是外部开发者，请 fork 本仓库到自己的个人或组织账户中，并 clone 自己账户中的 fork 版本以方便提交 PR。
 
 在你专门用来放项目代码的目录 (如果没有的话，新建一个，比如 `C:\Projects`) 运行以下命令 clone 仓库到本地并初始化 Git 子模块:
