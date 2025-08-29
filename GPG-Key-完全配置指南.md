@@ -34,13 +34,13 @@
 
   * **Windows 系统:**
 
-    1.  访问 [[Gpg4win 官网](https://www.gpg4win.org/)] (https://www.gpg4win.org/)。
+    1.  访问  [Gpg4win 官网](https://www.gpg4win.org/)。
     2.  下载并安装最新版本。安装过程中保持默认选项即可。安装完成后，它会自动将 GPG 工具添加到系统环境中。
     3.  打开一个新的 `Git Bash` 终端（**推荐使用 Git Bash**，而不是 CMD 或 PowerShell）来执行后续命令。
 
   * **macOS 系统:**
 
-    1. 最简单的方式是使用 [[Homebrew](https://brew.sh/)] (https://brew.sh/)。如果你没有安装 Homebrew，请先访问官网安装。
+    1. 最简单的方式是使用  [Homebrew](https://brew.sh/)。如果你没有安装 Homebrew，请先访问官网安装。
 
     2. 打开“终端” (Terminal) 应用，运行以下命令：
 
