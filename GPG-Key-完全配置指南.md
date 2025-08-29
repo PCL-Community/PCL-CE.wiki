@@ -85,7 +85,7 @@
 
        直接按 `回车`，使用默认的 `(1) RSA and RSA` 即可。
 
-     * **What keysize do you want?** (您需要多大的密钥？)
+     * **What keysize do you want?** (您需要多长的密钥？)
 
        ```
        RSA keys may be between 1024 and 4096 bits long.
