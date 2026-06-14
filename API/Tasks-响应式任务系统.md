@@ -1,3 +1,6 @@
+> [!WARNING]
+> PCL-CE 仓库内 Wiki 已被迁移至 [docs.pclc.cc](https://docs.pclc.cc/ce/developers/)，此处所记载的内容可能过时。也请不要再对此 Wiki 进行维护。
+
 Tasks 是基于响应式模型的任务系统，位于 `PCL.Core.App.Tasks` 命名空间，用于管理可观察的后台任务生命周期。
 
 任务通过 `TaskCenter` 注册，自动生成可绑定 UI 的 `TaskModel` 实例。
