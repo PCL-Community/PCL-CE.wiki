@@ -1,3 +1,6 @@
+> [!WARNING]
+> PCL-CE 仓库内 Wiki 已被迁移至 [docs.pclc.cc](https://docs.pclc.cc/ce/developers/)，此处所记载的内容可能过时。也请不要再对此 Wiki 进行维护。
+
 GPG (GNU Privacy Guard) 可为 Git 提交提供数字签名，GitHub 据此验证提交者身份，验证通过后显示 **Verified** 徽章。
 
 准备工作：确保已安装 Git。
