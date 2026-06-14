@@ -1,3 +1,6 @@
+> [!WARNING]
+> PCL-CE 仓库内 Wiki 已被迁移至 [docs.pclc.cc](https://docs.pclc.cc/ce/developers/)，此处所记载的内容可能过时。也请不要再对此 Wiki 进行维护。
+
 EventBus 是基于生命周期服务的发布/订阅式事件总线，位于 `PCL.Core.App.EventBus` 命名空间，用于解耦事件的发布者与处理者。
 
 所有 API 均通过 `EventBusService` 公开。
