@@ -1,3 +1,6 @@
+> [!WARNING]
+> PCL-CE 仓库内 Wiki 已被迁移至 [docs.pclc.cc](https://docs.pclc.cc/ce/developers/)，此处所记载的内容可能过时。也请不要再对此 Wiki 进行维护。
+
 这个页面的主要内容为启动器 RPC 服务的基本信息及对外开放的 API 用法。
 
 ## 简介
